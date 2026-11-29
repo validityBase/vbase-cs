@@ -45,7 +45,7 @@ The written instructions below guide you through the process using the latest ve
    - **Keyboard Shortcut:**  
      Press **Ctrl + Shift + S** to stamp the selected range via the `StampRange` macro.
 
-> **Note:** Stamps are assigned to a [Collection](../docs/welcome/what-is-a-stamp.md#collection) based on the **Collection Name** specified in the Stamping Parameters.
+> **Note:** Stamps are assigned to a [Collection](https://docs.vbase.com/concepts-and-architecture/stamps-and-collections#collections) based on the **Collection Name** specified in the Stamping Parameters.
 
 4. You're now ready to start creating verifiable data!
 
@@ -63,7 +63,7 @@ To verify that your Excel data has been stamped:
 
 ### Collections
 
-To create a verifiable collection:
+To verify a collection:
 1. Zip all the stamped files in the relevant collection directory.  
    _(Exclude system files like `desktop.ini`.)_
 2. Verify the collection by loading the zipped file to:  
